@@ -1,3 +1,5 @@
+## Workout
+
 ### Parameters
 
 |   type  	|      name        |   example  	|                    description                    	|
@@ -10,6 +12,27 @@
 | string  	| workoutType      | EMOM       	| predefined workout types EMOM, AMRAP, E2M, WITHIN 	|
 | boolean 	| isAlternating    | true       	| if alternating legs, or arms                      	|
 | array   	| sessions         |            	| a list of session objects                         	|
+
+## Sessions
+
+### Parameters
+
+|   type  	|      name      	| example 	|                           description                          	|
+|:-------:	|:--------------:	|:-------:	|:--------------------------------------------------------------:	|
+| long    	| exerciseId     	| 1       	| id of the exercise this session referres too                   	|
+| int     	| weight         	| 90      	| weight in kilos                                                	|
+| int     	| distance       	| 30      	| distance in meters                                             	|
+| int     	| calories       	| 11      	| number of sets                                                 	|
+| int     	| repsFrom       	| 9       	| effort in percent                                              	|
+| int     	| repsTo         	| 12      	| predefined workout types EMOM, AMRAP, E2M, WITHIN              	|
+| boolean 	| forDistance    	| true    	| if alternating legs, or arms                                   	|
+| boolean 	| forCal         	| true    	| a list of session objects                                      	|
+| int     	| effort         	| 80      	| effort in percent                                              	|
+| boolean 	| strapless      	| true    	| if rowing is strapless or not                                  	|
+| int     	| damper         	| 3       	| damper setting for rower                                       	|
+| boolean 	| alternateSides 	| true    	| if alternating right/left legs/arms                            	|
+| string  	| workoutType    	| EMOM    	| one of the predefined workout types,  EMOM. E2M, WITHIN, AMRAP 	|
+| array   	| sessions       	|         	| a session can contain multiple sessions                        	|
 
 ### Example
 
