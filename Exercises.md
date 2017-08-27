@@ -1,8 +1,10 @@
-The application contains several "base" exercises that are accessible for all. These can be found when making a call to:
-
+The application contains several "base" exercises that are globally accessible. To fetch them you do a call to:
 ```
 GET /exercises
 ```
+
+### Examples:
+
 An example call to http://localhost:8080/exercises
 
 ```
