@@ -1,5 +1,7 @@
 ## Workout
 
+The workout object is the base object for creating a new workout or when fetching workouts. A workout usually contains some base parameters and then includes a series of different workout sessions.
+
 ### Parameters
 
 |   type  	|      name        |   example  	|                    description                    	|
