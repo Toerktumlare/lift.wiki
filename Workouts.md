@@ -1,3 +1,17 @@
+### Parameters
+
+Long id
+LocalDate date
+int work
+int rest
+int sets
+int effort
+WorkoutType workoutType     EMOM, WITHIN, E2M, AMRAP
+boolean isAlternating
+List<Session> sessions
+
+### Example
+
 Json example model for adding workouts
 
 ```
