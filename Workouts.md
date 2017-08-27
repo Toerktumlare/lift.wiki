@@ -1,15 +1,15 @@
 ### Parameters
 
-|   type  	|      name     	|   example  	|                    description                    	|
-|:-------	|:-------------	        |:----------    |  :-------------------------------------------------	|
-| string  	| date          	| 2017-06-05 	| date for the workout                              	|
-| int     	| work          	| 90         	| work time in seconds                              	|
-| int     	| rest          	| 30         	| rest time in seconds                              	|
-| int     	| sets          	| 3          	| number of sets                                    	|
-| int     	| effort        	| 90         	| effort in percent                                 	|
-| string  	| workoutType   	| EMOM       	| predefined workout types EMOM, AMRAP, E2M, WITHIN 	|
-| boolean 	| isAlternating 	| true       	| if alternating legs, or arms                      	|
-| array   	| sessions      	|            	| a list of session objects                         	|
+|   type  	|      name        |   example  	|                    description                    	|
+|:-------	|:-------------	   |:----------         |  :-------------------------------------------------	|
+| string  	| date             | 2017-06-05 	| date for the workout                              	|
+| int     	| work             | 90         	| work time in seconds                              	|
+| int     	| rest             | 30         	| rest time in seconds                              	|
+| int     	| sets             | 3          	| number of sets                                    	|
+| int     	| effort           | 90         	| effort in percent                                 	|
+| string  	| workoutType      | EMOM       	| predefined workout types EMOM, AMRAP, E2M, WITHIN 	|
+| boolean 	| isAlternating    | true       	| if alternating legs, or arms                      	|
+| array   	| sessions         |            	| a list of session objects                         	|
 
 ### Example
 
