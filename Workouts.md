@@ -1,14 +1,15 @@
 ### Parameters
 
-Long id
-LocalDate date
-int work
-int rest
-int sets
-int effort
-WorkoutType workoutType     EMOM, WITHIN, E2M, AMRAP
-boolean isAlternating
-List<Session> sessions
+| type    	|      name     	|          values          	|   example  	|          description         	|
+|---------	|:-------------:	|:------------------------:	|:----------:	|:----------------------------:	|
+| string  	| date          	|                          	| 2017-06-05 	| date for the workout         	|
+| int     	| work          	|                          	| 90         	| work time in seconds         	|
+| int     	| rest          	|                          	| 30         	| rest time in seconds         	|
+| int     	| sets          	|                          	| 3          	| number of sets               	|
+| int     	| effort        	|                          	| 90         	| effort in percent            	|
+| string  	| workoutType   	| EMOM, WITHIN, E2M, AMRAP 	| EMOM       	| predefined workout types     	|
+| boolean 	| isAlternating 	|                          	| true       	| if alternating legs, or arms 	|
+| array   	| sessions      	|                          	|            	| a list of session objects    	|
 
 ### Example
 
