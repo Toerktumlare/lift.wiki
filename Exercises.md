@@ -1,3 +1,8 @@
+The application contains several "base" exercises that are accessible for all. These can be found when making a call to:
+
+```
+GET /exercises
+```
 An example call to http://localhost:8080/exercises
 
 ```
