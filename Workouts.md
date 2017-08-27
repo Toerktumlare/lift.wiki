@@ -9,31 +9,31 @@ Json example model for adding workouts
   "effort": 85,
   "sessions": [
     {
-      "exerciseId": %1$d,
+      "exerciseId": 1,
       "alternateSides": true
     },
     {
-      "exerciseId": %2$d
+      "exerciseId": 2
     },
     {
-      "exerciseId": %3$d,
+      "exerciseId": 3,
       "forCal": true
     },
     {
-      "exerciseId": %4$d,
+      "exerciseId": 4,
       "forDistance": true
     },
     {
       "workoutType": "AMRAP",
       "sessions": [
         {
-          "exerciseId": %5$d,
+          "exerciseId": 5,
           "repsFrom": 5,
           "repsTo": 5,
           "alternateSides": true
         },
         {
-          "exerciseId": %6$d,
+          "exerciseId": 6,
           "distance": 30
         }
       ]
