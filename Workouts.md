@@ -1,7 +1,7 @@
 ### Parameters
 
 |   type  	|      name     	|   example  	|                    description                    	|
-|:-------:	|:-------------:	|:----------:	|:-------------------------------------------------:	|
+|:-------:	|:-------------:	|:----------:|:-------------------------------------------------:	|
 | string  	| date          	| 2017-06-05 	| date for the workout                              	|
 | int     	| work          	| 90         	| work time in seconds                              	|
 | int     	| rest          	| 30         	| rest time in seconds                              	|
