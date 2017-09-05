@@ -56,5 +56,5 @@ We connect these with the ```Session```object that contains all the metedata nee
 Lets say we want to perform two exercises in concession to each other each starting every minute with a certain tempo?
 ```
 [Workout]--[Session]--[Session]
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\-[Session]
+               \------[Session]
 ```
