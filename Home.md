@@ -53,8 +53,10 @@ Our ```Workout``` contains the metadata about the workout. Date, time, what type
 We connect these with the ```Session```object that contains all the metedata needed to determine how this exercise should be performed. As in the case above it could contain the tempo described (3011).
 
 ## More complicated Sessions
-Lets say we want to perform two exercises in concession to each other each starting every minute with a certain tempo?
+Lets say we want to perform two exercises in concession to each other each starting every minute with a certain tempo? Simple we build a ```Session``` out of multiple ```Session```s.
 ```
-[Workout]--[Session]--[Session]
-               \------[Session]
+[Workout]--[Session]--[Session]--[Exercise]
+               \------[Session]--[Exercise]
 ```
+
+```Workout``` contains metadata about the workout. And each session contains metadata that applies to either itself or its children.
