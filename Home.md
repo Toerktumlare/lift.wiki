@@ -1,7 +1,7 @@
 # Lift basics
 Crossfit workouts can be quite complicated. To model them in a persistant environment is even more complicated. 
 
-A workout isn't as simple as going to the gym record your repetitions of a certain exercise and then leave with a smile on your face. It's a bit trickier than that.
+A workout isn't as simple as going to the gym and record your repetitions of a certain exercise. After that leave with a smile on your face. It's a bit trickier than that.
 
 ## Basics of a crossfit workout
 A Crossfit workout can be one or multiple exercises performed during a number of repetitions, during a period of time or a combination of both.
